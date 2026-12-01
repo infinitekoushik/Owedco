@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Calculate the R&D Tax Credit (With Example) | Owedco</title>
+<meta name="description" content="Step by step math for the federal R&D tax credit. QREs, the ASC and regular methods, two worked examples, the reduced credit election and common mistakes.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://owedco.com/blog/how-to-calculate-rd-tax-credit">
+<meta property="og:title" content="How to Calculate the R&amp;D Tax Credit: Formula and Worked Examples">
+<meta property="og:description" content="Step by step math for the federal R&D tax credit. QREs, the ASC and regular methods, two worked examples, the reduced credit election and common mistakes.">
+<meta property="og:url" content="https://owedco.com/blog/how-to-calculate-rd-tax-credit">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://owedco.com/og-image.jpg">
+<meta property="og:site_name" content="Owedco">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://owedco.com/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Calculate the R&D Tax Credit: Formula and Worked Examples","author":{"@type":"Organization","name":"Owedco"},"publisher":{"@type":"Organization","name":"Owedco","url":"https://owedco.com"},"datePublished":"2026-11-30","dateModified":"2026-11-30","mainEntityOfPage":"https://owedco.com/blog/how-to-calculate-rd-tax-credit"}</script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-L8QNJVR2MM');
+(function(){var done=0,ev=['pointerdown','keydown','scroll','touchstart','mousemove'];
+function go(){if(done)return;done=1;ev.forEach(function(e){removeEventListener(e,go)});
+var g=document.createElement('script');g.async=1;g.src='https://www.googletagmanager.com/gtag/js?id=G-L8QNJVR2MM';document.head.appendChild(g);
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','zi70t8zr9s');}
+ev.forEach(function(e){addEventListener(e,go,{passive:true})});
+addEventListener('load',function(){setTimeout(go,5000)});})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap"></noscript>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+:root{--navy:#090E1A;--navy-card:#111827;--navy-edge:#1C2A3E;--gold:#C9A84C;--gold-lt:#E2C06A;--white:#FFFFFF;--text-dim:#8396AE;--text-body:#A8BCCE;--good:#3DB87A;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+body{background:var(--navy);color:var(--white);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+.site-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(9,14,26,0.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--navy-edge);display:flex;align-items:center;justify-content:space-between;padding:0 32px;height:58px;}
+.logo{font-family:'DM Serif Display',serif;font-size:21px;color:var(--gold);text-decoration:none;flex-shrink:0;}
+.nav-links{display:flex;align-items:center;gap:6px;}
+.nav-links a{font-size:13px;font-weight:500;color:var(--text-dim);text-decoration:none;padding:6px 12px;border-radius:7px;transition:color 0.15s,background 0.15s;white-space:nowrap;}
+.nav-links a:hover{color:var(--white);background:rgba(255,255,255,0.05);}
+.nav-cta{font-size:13px!important;font-weight:600!important;color:#160F00!important;background:var(--gold)!important;padding:7px 16px!important;border-radius:7px;}
+.nav-cta:hover{background:var(--gold-lt)!important;}
+.nav-hamburger{display:none;flex-direction:column;gap:4px;background:none;border:none;cursor:pointer;padding:6px;}
+.nav-hamburger span{display:block;width:22px;height:2px;background:var(--text-dim);border-radius:2px;}
+.mobile-menu{display:none;position:fixed;top:58px;left:0;right:0;background:var(--navy-card);border-bottom:1px solid var(--navy-edge);padding:12px 0;z-index:99;flex-direction:column;}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{font-size:15px;color:var(--text-body);text-decoration:none;padding:12px 28px;border-bottom:1px solid var(--navy-edge);transition:color 0.14s;}
+.mobile-menu a:last-child{border-bottom:none;}
+.mobile-menu a:hover{color:var(--white);}
+.mobile-menu a.mcta{color:var(--gold);font-weight:600;}
+.page-wrap{max-width:700px;margin:0 auto;padding:90px 24px 80px;}
+.breadcrumb{font-size:12px;color:var(--text-dim);margin-bottom:24px;}
+.breadcrumb a{color:var(--text-dim);text-decoration:none;}
+.breadcrumb a:hover{color:var(--gold);}
+.breadcrumb span{margin:0 6px;}
+.post-tag{display:inline-block;font-size:11px;font-weight:600;color:var(--gold);letter-spacing:0.07em;text-transform:uppercase;background:rgba(201,168,76,0.1);padding:3px 10px;border-radius:4px;margin-bottom:14px;}
+.post-meta{font-size:12px;color:var(--text-dim);margin-bottom:20px;}
+h1{font-family:'DM Serif Display',serif;font-size:clamp(28px,5vw,42px);line-height:1.15;letter-spacing:-0.02em;color:var(--white);margin-bottom:14px;}
+.lede{font-size:17px;color:var(--text-body);line-height:1.7;margin-bottom:36px;border-left:2px solid var(--gold);padding-left:16px;}
+h2{font-family:'DM Serif Display',serif;font-size:24px;color:var(--white);margin:40px 0 14px;line-height:1.25;}
+p{font-size:15.5px;color:var(--text-body);line-height:1.75;margin-bottom:18px;}
+ul,ol{padding-left:20px;margin-bottom:18px;}
+li{font-size:15.5px;color:var(--text-body);line-height:1.7;margin-bottom:6px;}
+p a,li a{color:var(--gold);text-decoration:underline;text-underline-offset:2px;}
+.callout{background:var(--navy-card);border:1px solid var(--navy-edge);border-left:3px solid var(--gold);border-radius:10px;padding:20px 22px;margin:28px 0;}
+.callout p{margin-bottom:0;font-size:15px;}
+.cta-block{background:linear-gradient(135deg,rgba(201,168,76,0.1),rgba(201,168,76,0.03));border:1px solid rgba(201,168,76,0.28);border-radius:13px;padding:30px;margin:40px 0;text-align:center;}
+.cta-block h3{font-family:'DM Serif Display',serif;font-size:22px;color:var(--white);margin-bottom:10px;}
+.cta-block p{color:var(--text-dim);font-size:14px;margin-bottom:20px;}
+.cta-block a{display:inline-block;background:var(--gold);color:#160F00;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;padding:13px 30px;border-radius:9px;text-decoration:none;transition:transform 0.15s,background 0.15s;}
+.cta-block a:hover{transform:translateY(-1px);background:var(--gold-lt);}
+.rule{height:1px;background:var(--navy-edge);margin:36px 0;}
+.post-footer{font-size:12px;color:var(--text-dim);margin-top:32px;line-height:1.6;}
+.site-footer{border-top:1px solid var(--navy-edge);padding:28px 24px;max-width:700px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+.site-footer span{font-size:12px;color:var(--text-dim);}
+.footer-links{display:flex;gap:18px;flex-wrap:wrap;}
+.footer-links a{font-size:12px;color:var(--text-dim);text-decoration:none;transition:color 0.14s;}
+.footer-links a:hover{color:var(--white);}
+@media(max-width:640px){
+  .site-nav{padding:0 16px;}
+  .nav-links{display:none;}
+  .nav-hamburger{display:flex;}
+  .page-wrap{padding:74px 16px 60px;}
+  h1{font-size:26px;}
+  .lede{font-size:15px;}
+  h2{font-size:21px;}
+  p,li{font-size:14.5px;}
+  .cta-block{padding:22px 16px;}
+  .cta-block a{width:100%;text-align:center;display:block;}
+  .site-footer{flex-direction:column;align-items:flex-start;padding:22px 16px;}
+  .footer-links{gap:12px;}
+}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+  <a class="logo" href="/">Owedco</a>
+  <div class="nav-links">
+    <a href="/about">About</a>
+    <a href="/blog/" class="active">Blog</a>
+    <a href="/activity-checker">Activity Checker</a>
+    <a href="/rd-tax-credit-calculator">Calculator</a>
+    <a href="/partners">Partners</a>
+    <a href="/" class="nav-cta">Check Eligibility</a>
+  </div>
+  <button class="nav-hamburger" aria-label="Open menu" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/">Home</a>
+  <a href="/about">About</a>
+  <a href="/blog/">Blog</a>
+  <a href="/activity-checker">Activity Checker</a>
+  <a href="/rd-tax-credit-calculator">Calculator</a>
+  <a href="/contact">Contact</a>
+  <a href="/privacy">Privacy</a>
+  <a href="/terms">Terms</a>
+  <a href="/disclaimer">Disclaimer</a>
+  <a href="/support">Support Us</a>
+  <a href="/partners">Partner Program</a>
+  <a href="/" class="mcta">Check My Eligibility</a>
+</div>
+<div class="page-wrap" role="main">
+  <div class="breadcrumb"><a href="/">Home</a><span>›</span><a href="/blog/">Blog</a><span>›</span>How to Calculate the R&amp;D Credit</div>
+  <div class="post-tag">Calculation Guide</div>
+  <h1>How to Calculate the R&amp;D Tax Credit: Formula and Worked Examples</h1>
+  <p class="post-meta">Owedco &nbsp;·&nbsp; Updated for the 2026 tax year &nbsp;·&nbsp; 7 min read</p>
+  <p class="lede">The formula is short. The mistakes are expensive. Here is every step with real numbers.</p>
+  <p>Most calculators hide the math behind a button. Here is all of it, with numbers you can check on a napkin. If you would rather skip to the answer, the free <a href="/rd-tax-credit-calculator">R&amp;D tax credit calculator</a> runs everything below for you.</p>
+  <h2>Step 1: Add up your qualified research expenses</h2>
+  <p>The credit is a percentage of your qualified research expenses, called QREs. There are three buckets that matter for most businesses:</p>
+  <ul>
+    <li><strong>Wages.</strong> Pay for employees who do qualified research, directly supervise it or directly support it. Only the share of their time spent on qualifying work counts.</li>
+    <li><strong>Supplies.</strong> Materials used up in the research, such as prototype parts, lab consumables and test materials. Not equipment you depreciate, and not general office supplies.</li>
+    <li><strong>Contract research.</strong> What you paid outside contractors to do qualified work for you. Generally only 65 percent of that cost counts.</li>
+  </ul>
+  <p>Amounts paid to rent or lease computers used in the research, which includes cloud computing for development and testing, can also count. Only work that passes the <a href="/blog/rd-tax-credit-four-part-test">four-part test</a> goes in.</p>
+  <p>Example: an engineer earns $150,000 and spends 60 percent of the year on qualifying work. That is $90,000 of QREs, not $150,000. Counting the full salary is the first mistake that shows up in audits.</p>
+  <h2>Step 2: Pick a method</h2>
+  <p>There are two ways to compute the federal credit, and you choose one.</p>
+  <ul>
+    <li><strong>Alternative Simplified Credit (ASC).</strong> 14 percent of the QREs that exceed 50 percent of your average QREs from the three prior years. If you had no QREs in any one of those three years, it is 6 percent of this year's QREs.</li>
+    <li><strong>Regular Credit.</strong> 20 percent of the QREs above a base amount. The base is a fixed-base percentage multiplied by your average gross receipts from the prior four years, and it can never be less than 50 percent of this year's QREs.</li>
+  </ul>
+  <p>The regular method needs years of gross receipts and QRE history and gets complicated fast. Most small and mid-size businesses use the ASC because it only needs your own recent spending. Your CPA can run both and pick the larger number.</p>
+  <h2>Worked example: a company with a spending history</h2>
+  <p>This year's QREs are $300,000. The prior three years were $100,000, $150,000 and $200,000.</p>
+  <ol>
+    <li>Average of the prior three years: $150,000</li>
+    <li>Half of that average: $75,000</li>
+    <li>QREs above that line: $300,000 minus $75,000 = $225,000</li>
+    <li>Credit at 14 percent: <strong>$31,500</strong></li>
+  </ol>
+  <p>One catch people miss: the prior-year numbers are what you actually spent on qualified research, not what you claimed. Never claiming the credit does not zero out your history.</p>
+  <h2>Worked example: first-time claim with no history</h2>
+  <p>You have $300,000 of QREs this year and had none in at least one of the prior three years. The credit is 6 percent of $300,000, which is <strong>$18,000</strong>.</p>
+  <h2>Step 3: Decide on the reduced credit</h2>
+  <p>Section 280C(c) stops you from taking a full deduction and a full credit on the same dollars. You either reduce your research deduction by the credit or elect a reduced credit, which cuts the credit by the corporate tax rate of 21 percent. Electing the reduced credit means multiplying by 79 percent.</p>
+  <p>On the $31,500 example, that is $24,885. Whether to take the reduced credit depends on your tax position and how research costs are deducted under current law, so this is a good place to ask your CPA. Our <a href="/blog/rd-tax-credit-vs-rd-deduction-2026">credit versus deduction guide</a> covers how the 2025 law change affects that choice.</p>
+  <h2>A quick sanity check on your result</h2>
+  <p>If your research spending stays flat year over year, the ASC works out to roughly 7 percent of your QREs before the reduced-credit election. Faster growth pushes the effective rate higher. A result far above or below that range is worth a second look at your inputs.</p>
+  <h2>Startups can turn the credit into cash</h2>
+  <p>A qualified small business can apply up to $500,000 of the credit against payroll taxes instead of income tax, which makes it usable before you are profitable. Details and eligibility rules are in the <a href="/blog/rd-tax-credit-startups-payroll-taxes">startup payroll tax guide</a>.</p>
+  <h2>Common calculation mistakes</h2>
+  <ul>
+    <li>Counting 100 percent of salaries instead of the qualifying share of time</li>
+    <li>Counting 100 percent of contractor invoices instead of 65 percent</li>
+    <li>Including research that was funded by a customer or paid for regardless of results</li>
+    <li>Ignoring prior-year QREs when computing the ASC base</li>
+    <li>Counting work that never passed the four-part test</li>
+    <li>Forgetting that many states have their own credit on top of the federal one</li>
+  </ul>
+  <div class="callout">
+    <p>Every one of these mistakes goes in the same direction in an audit: your credit gets smaller and you pay interest on the difference. Keep the time records that back up each percentage you claim.</p>
+  </div>
+  <div class="cta-block">
+    <h3>Skip the napkin math</h3>
+    <p>Enter wages, supplies, contractors and cloud costs. Get your federal credit under both methods, your state credits and multi-year totals. Free, no email.</p>
+    <a href="/rd-tax-credit-calculator">Open the Calculator</a>
+  </div>
+  <div class="rule"></div>
+  <p class="post-footer">This article is for informational purposes only and does not constitute tax or legal advice. R&amp;D credit eligibility depends on your specific activities and qualified expenses. Consult a qualified tax professional before filing any credit claim.</p>
+</div>
+<footer class="site-footer">
+  <span>&copy; 2026 Owedco. All rights reserved.</span>
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/blog/">Blog</a>
+    <a href="/activity-checker">Activity Checker</a>
+    <a href="/rd-tax-credit-calculator">Calculator</a>
+    <a href="/partners">Partners</a>
+    <a href="/contact">Contact</a>
+    <a href="/terms">Terms</a>
+    <a href="/disclaimer">Disclaimer</a>
+    <a href="/privacy">Privacy</a>
+    <a href="/support">Support Us</a>
+  </div>
+</footer>
+<script>function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open');}</script>
+</body>
+</html>
