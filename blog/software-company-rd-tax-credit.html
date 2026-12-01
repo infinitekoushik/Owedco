@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Owedco">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://owedco.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Does My Software Company Qualify for the R&D Tax Credit?","author":{"@type":"Organization","name":"Owedco"},"publisher":{"@type":"Organization","name":"Owedco","url":"https://owedco.com"},"datePublished":"2026-09-01","dateModified":"2026-09-01","mainEntityOfPage":"https://owedco.com/blog/software-company-rd-tax-credit"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Does My Software Company Qualify for the R&D Tax Credit?","author":{"@type":"Organization","name":"Owedco"},"publisher":{"@type":"Organization","name":"Owedco","url":"https://owedco.com"},"datePublished":"2026-09-01","dateModified":"2026-12-01","mainEntityOfPage":"https://owedco.com/blog/software-company-rd-tax-credit"}</script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-L8QNJVR2MM');
 (function(){var done=0,ev=['pointerdown','keydown','scroll','touchstart','mousemove'];
@@ -92,6 +92,9 @@ li{font-size:15.5px;color:var(--text-body);line-height:1.7;margin-bottom:6px;}
   .site-footer{flex-direction:column;align-items:flex-start;padding:22px 16px;}
   .footer-links{gap:12px;}
 }
+.related{font-size:14px;color:var(--text-body);line-height:1.8;border-top:1px solid var(--navy-edge);padding-top:18px;margin:32px 0 0;}
+.related a{color:var(--gold);text-decoration:underline;text-underline-offset:2px;}
+.ilink a{color:var(--gold);text-decoration:underline;text-underline-offset:2px;}
 </style>
 </head>
 <body>
@@ -134,11 +137,12 @@ li{font-size:15.5px;color:var(--text-body);line-height:1.7;margin-bottom:6px;}
   <h2>What the IRS actually requires</h2>
   <p>The credit is governed by what the IRS calls the four-part test. Your activity needs to pass all four parts. Here they are without the jargon:</p>
   <ol>
-    <li><strong>It has to be technological.</strong> The work must rely on engineering, computer science, biology, chemistry or a related hard science. Writing marketing copy doesn't qualify. Building the product that delivers it might.</li>
-    <li><strong>It has to involve experimentation.</strong> You need to be testing and evaluating different approaches, not just executing a known solution. If you knew exactly how you'd build it before you started, it doesn't qualify. If you tried three approaches before finding one that worked, it probably does.</li>
-    <li><strong>The uncertainty has to be technical, not business.</strong> "Will customers buy this?" is a business question. "Can we build this fast enough to handle 100,000 concurrent users?" is a technical question. Only the second one counts.</li>
-    <li><strong>It has to be aimed at something useful.</strong> The development needs to be directed at creating or improving a product, process, software, technique, formula or invention. Almost all software development clears this bar easily.</li>
+    <li><strong>Permitted purpose.</strong> You are building a new or improved product, process or piece of software, aimed at function, performance, reliability or quality. Cosmetic changes do not count.</li>
+    <li><strong>Technological in nature.</strong> The work has to rely on computer science, engineering or another hard science. Writing marketing copy doesn't qualify. Building the product that delivers it might.</li>
+    <li><strong>Elimination of uncertainty.</strong> At the start you did not know whether you could build it, how, or what the right design was. The uncertainty has to be technical. "Will customers buy this?" is a business question. "Can we handle 100,000 concurrent users on this stack?" is a technical one.</li>
+    <li><strong>Process of experimentation.</strong> You evaluated alternatives through testing, prototyping or modeling. If you knew exactly how you'd build it before you started, it doesn't qualify. If you tried three approaches before one worked, it probably does.</li>
   </ol>
+  <p class="ilink">The full breakdown, including the 80 percent rule and what fails each part, is in the <a href="/blog/rd-tax-credit-four-part-test">four-part test guide</a>.</p>
   <div class="callout">
     <p>Most software development involves exactly this kind of technical uncertainty and iteration, especially in the early stages of a product. The issue isn't usually whether the work qualifies. It's whether founders know to document it and claim it.</p>
   </div>
@@ -172,7 +176,26 @@ li{font-size:15.5px;color:var(--text-body);line-height:1.7;margin-bottom:6px;}
   <h2>The one thing that trips most companies up</h2>
   <p>Documentation. The IRS requires contemporaneous records, meaning notes made at the time, not reconstructed afterward. Time logs, Jira tickets, GitHub commit messages, design docs, architecture notes, Slack threads: all of this counts. Most software companies already have it. They just haven't organised it with this purpose in mind.</p>
   <p>A specialist will walk you through exactly what to pull together. The first review is free and you won't owe them anything unless they recover money for you.</p>
-  <div class="cta-block">
+      <h2>Is your software "internal use"? This is where claims die</h2>
+  <p>Software gets an extra hurdle when it is built mainly for your own back office. The IRS calls that internal-use software, and the regulations define it as software developed for general and administrative functions like financial management, HR and support services. It has to clear a much higher bar, including a "high threshold of innovation" test, so most internal payroll or accounting tools do not make it.</p>
+  <p>Software you sell, license, host for customers or build into your product is not internal use. A SaaS company building its own product is on the easy side of this line. Know which side each project is on before you claim it.</p>
+  <h2>Cloud costs: development yes, production no</h2>
+  <p>Amounts you pay to rent or lease computers for research can count, which covers the cloud environments your team uses to build and test. Dev, staging and test infrastructure used for qualifying work is the normal case. Production servers that serve your customers are commercial operations, so they generally do not count. Split your cloud bill by environment before you hand it to anyone.</p>
+  <h2>Where QA and testing fit</h2>
+  <p>Testing that evaluates competing designs while you build something counts as part of the experimentation. Routine regression testing on code that already shipped does not, and the rules exclude research after commercial release. Ask whether the test was there to answer a technical question or to confirm that nothing broke.</p>
+  <h2>Turn Jira and GitHub into a time record</h2>
+  <p>Auditors want records made at the time of the work, and you already have them. The practical method is to tag epics or projects as qualifying or not, pull hours or sprint allocations per person against those tags, and keep a short note per project describing the technical problem and what you tried. Commit history, pull request discussions and design docs back it up. Do this each quarter instead of reconstructing a year in a panic.</p>
+  <h2>AI and machine learning work</h2>
+  <p>Designing model architectures, building training pipelines, running evaluations against alternatives and tuning for latency or accuracy are all experimentation on a technical problem. Wiring up an existing API with a prompt and shipping it usually is not, because the capability and the method were already known.</p>
+  <h2>What a real software claim looks like</h2>
+  <p>Say you have 8 engineers averaging $160,000, and 55 percent of their time goes to qualifying work. That is $704,000 of wages. Add $65,000 for contractors (65 percent of $100,000 paid) and $30,000 of development cloud costs. Total qualified research expenses: $799,000.</p>
+  <ul>
+    <li><strong>First claim, no prior-year spending:</strong> 6 percent of $799,000 is $47,940.</li>
+    <li><strong>With $500,000 average prior-year spending:</strong> 14 percent of ($799,000 minus $250,000) is $76,860. If you elect the reduced credit, multiply by 79 percent for about $60,700.</li>
+  </ul>
+  <p class="ilink">The steps behind those numbers are in the <a href="/blog/how-to-calculate-rd-tax-credit">calculation guide</a>. If you are under five years old with under $5M in revenue, read the <a href="/blog/rd-tax-credit-startups-payroll-taxes">payroll tax offset guide</a> too, because that credit can turn into cash.</p>
+<p class="related"><strong>More from Owedco:</strong> <a href="/blog/rd-tax-credit-four-part-test">The four-part test explained</a> &nbsp;·&nbsp; <a href="/blog/how-to-calculate-rd-tax-credit">How to calculate the R&amp;D credit</a> &nbsp;·&nbsp; <a href="/blog/california-rd-tax-credit">California R&amp;D credit</a> &nbsp;·&nbsp; <a href="/rd-tax-credit-calculator">Free calculator</a></p>
+<div class="cta-block">
     <h3>Find out where you stand in 90 seconds</h3>
     <p>Six questions. No signup, no credit card. Just an honest answer about whether your business qualifies and a rough estimate of what you might recover.</p>
     <a href="/">Check If I Qualify for Free</a>
