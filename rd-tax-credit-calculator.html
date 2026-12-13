@@ -522,7 +522,7 @@ addEventListener('load',function(){setTimeout(go,5000)});})();
     <li><strong>Caps, pre-approval and certification.</strong> Some states cap total credits, run applications or require a certificate before you claim.</li>
     <li><strong>Refundability.</strong> Some credits can be paid in cash, others only reduce tax and carry forward.</li>
   </ul>
-  <p>The selector lists states that have a research credit program so you know to ask. Check your state revenue department&#39;s current instructions or ask your CPA before counting on a number. See our <a href="/methodology">methodology page</a>.</p>
+  <p>The selector lists states that have a research credit program so you know to ask. We have verified rules, with links to official sources, for <a href="/state-rd-tax-credits">California, Texas, Minnesota, Massachusetts, Pennsylvania, Georgia, Arizona and Illinois</a>. For any other state, check your revenue department&#39;s current instructions or ask your CPA. See our <a href="/methodology">methodology page</a>.</p>
 
   <h2>Industry Guides</h2>
   <div class="il-grid">
@@ -705,6 +705,8 @@ function calc(){
     document.getElementById('stateInner').className='state-inner';
     document.getElementById('stateName').textContent=STATES[sk]+' has a research credit program';
     document.getElementById('stateNote').textContent='Not included in your total. State credits usually apply to the increase in in-state research spending over a base amount, and rules on refundability, caps and certification change often. Check your state revenue department or ask a CPA.';
+    var vs=['CA','TX','MN','MA','PA','GA','AZ','IL'];
+    if(vs.indexOf(sk)>-1){document.getElementById('stateNote').innerHTML='Not included in your total. State credits usually apply to the increase in in-state research spending over a base amount. <a href="/state-rd-tax-credits#'+STATES[sk].toLowerCase()+'" style="color:var(--gold)">See the verified '+STATES[sk]+' rules and official sources.</a>';}
   } else {
     document.getElementById('stateInner').className='state-inner none';
     document.getElementById('stateName').textContent='No state selected';
