@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R&amp;D Tax Credit Calculator (Embed) | Owedco</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://owedco.com/rd-tax-credit-calculator">
+<style>
+:root{--bg:#090E1A;--card:#111827;--bd:#1C2A3E;--gold:#C9A84C;--tx:#A8BCCE;--wh:#fff;--dim:#8396AE;--gr:#3DB87A}
+body.light{--bg:#fff;--card:#F5F7FA;--bd:#D5DCE6;--gold:#8A6A12;--tx:#374151;--wh:#111827;--dim:#5B6675;--gr:#16794A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--tx);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:14px}
+h1{font-size:16px;color:var(--wh);margin-bottom:10px}
+label{display:block;font-size:12px;font-weight:600;color:var(--wh);margin:10px 0 3px}
+input,select{width:100%;background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:8px 10px;color:var(--wh);font-size:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.res{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:14px;margin-top:14px;text-align:center}
+.big{font-size:30px;font-weight:700;color:var(--gold)}
+.small{font-size:12px;color:var(--dim)}
+.line{display:flex;justify-content:space-between;font-size:13px;padding:3px 0;border-bottom:1px solid var(--bd)}
+.line:last-child{border:0}
+.chk{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:13px;color:var(--wh)}
+.chk input{width:auto}
+a{color:var(--gold)}
+.foot{margin-top:12px;text-align:center;font-size:12px;color:var(--dim)}
+@media(max-width:380px){.row{grid-template-columns:1fr}}
+</style></head>
+<body>
+<h1>Federal R&amp;D Tax Credit Estimator</h1>
+<div class="row">
+ <div><label for="w">Total wages of R&amp;D staff ($)</label><input id="w" type="number" min="0" inputmode="decimal" placeholder="500000"></div>
+ <div><label for="p">% of their time on R&amp;D</label><input id="p" type="number" min="0" max="100" value="70"></div>
+</div>
+<div class="row">
+ <div><label for="s">Supplies used in R&amp;D ($)</label><input id="s" type="number" min="0" inputmode="decimal"></div>
+ <div><label for="c">Contract research paid ($)</label><input id="c" type="number" min="0" inputmode="decimal"></div>
+</div>
+<label for="k">Cloud / computing used in R&amp;D ($)</label><input id="k" type="number" min="0" inputmode="decimal">
+<label for="a">Average yearly R&amp;D spend, prior 3 years ($)</label><input id="a" type="number" min="0" inputmode="decimal" placeholder="Leave blank if none">
+<label class="chk"><input id="r" type="checkbox"> C corp taking the reduced credit election</label>
+<div class="res">
+ <div class="small">Estimated federal credit</div>
+ <div class="big" id="out">$0</div>
+ <div class="small" id="meth">Enter your numbers above</div>
+ <div style="margin-top:10px">
+  <div class="line"><span>Qualified wages</span><span id="bw">$0</span></div>
+  <div class="line"><span>Contract research (65%)</span><span id="bc">$0</span></div>
+  <div class="line"><span>Total QREs</span><span id="bq">$0</span></div>
+ </div>
+</div>
+<p class="small" style="margin-top:8px">Rough estimate under the Alternative Simplified Credit. Not tax advice.</p>
+<p class="foot">Calculator by <a href="https://owedco.com/rd-tax-credit-calculator" target="_blank" rel="noopener">Owedco</a> · <a href="https://owedco.com/methodology" target="_blank" rel="noopener">How it works</a></p>
+<script>
+(function(){
+if(/theme=light/.test(location.search))document.body.className='light';
+function v(i){var x=parseFloat(document.getElementById(i).value);return isNaN(x)||x<0?0:x}
+function f(n){return '$'+Math.round(n).toLocaleString('en-US')}
+function calc(){
+ var pct=Math.min(100,v('p'));
+ var wages=v('w')*pct/100;
+ if(pct>=80)wages=v('w');
+ var con=v('c')*0.65;
+ var qre=wages+v('s')+con+v('k');
+ var avg=v('a'),cr,m;
+ if(avg>0){cr=Math.max(0,qre-avg*0.5)*0.14;m='14% ASC above base'}else{cr=qre*0.06;m='6% ASC, no prior R&D'}
+ if(document.getElementById('r').checked)cr*=0.79;
+ document.getElementById('out').textContent=f(cr);
+ document.getElementById('meth').textContent=qre>0?m+(document.getElementById('r').checked?', reduced election':''):'Enter your numbers above';
+ document.getElementById('bw').textContent=f(wages);
+ document.getElementById('bc').textContent=f(con);
+ document.getElementById('bq').textContent=f(qre);
+}
+var els=document.querySelectorAll('input');
+for(var i=0;i<els.length;i++){els[i].addEventListener('input',calc);els[i].addEventListener('change',calc)}
+calc();
+})();
+</script></body></html>
