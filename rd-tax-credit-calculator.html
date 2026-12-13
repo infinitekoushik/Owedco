@@ -4,24 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Free R&D Tax Credit Calculator (2026) | Owedco</title>
-  <meta name="description" content="Free R&D tax credit calculator for US businesses. Wages, supplies, contractors, cloud costs, 20 states, ASC and Regular Credit, prior 3-year base period, multi-year totals. No email required." />
+  <meta name="description" content="Free R&D tax credit calculator for US businesses. Wages, supplies, contractors, cloud costs, ASC and Regular Credit methods, prior 3-year base period, startup payroll offset. No email required." />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="R&D Tax Credit Calculator (2026) | Free Federal and State Estimator" />
-  <meta property="og:description" content="The most complete free R&D tax credit calculator online. Federal ASC and Regular Credit, 20 states, startup payroll offset, prior year base period, multi-year totals. No email gate." />
+  <meta property="og:description" content="The most complete free R&D tax credit calculator online. Federal ASC and Regular Credit, startup payroll offset and prior year base period. No email gate." />
   <meta property="og:url" content="https://owedco.com/rd-tax-credit-calculator" />
   <meta property="og:image" content="https://owedco.com/og-image.jpg" />
   <meta property="og:site_name" content="Owedco" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="R&D Tax Credit Calculator (2026) | Free Federal and State Estimator" />
-  <meta name="twitter:description" content="Free R&D tax credit calculator. 20 states, ASC and Regular Credit, no email gate." />
+  <meta name="twitter:description" content="Free R&D tax credit calculator. ASC and Regular Credit, startup payroll offset, no email gate." />
   <meta name="twitter:image" content="https://owedco.com/og-image.jpg" />
 
   <link rel="canonical" href="https://owedco.com/rd-tax-credit-calculator" />
   <link rel="icon" href="/favicon-32.png" />
 
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"R&D Tax Credit Calculator","url":"https://owedco.com/rd-tax-credit-calculator","description":"Free R&D tax credit calculator estimating federal and state research credits for US businesses using ASC and Regular Credit methods.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  {"@context":"https://schema.org","@type":"WebApplication","name":"R&D Tax Credit Calculator","url":"https://owedco.com/rd-tax-credit-calculator","description":"Free R&D tax credit calculator estimating the federal research credit for US businesses using ASC and Regular Credit methods.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -227,13 +227,12 @@ addEventListener('load',function(){setTimeout(go,5000)});})();
 <div class="hero">
   <div class="hero-pill">Free Tool, No Email Required.</div>
   <h1>R&amp;D Tax Credit Calculator</h1>
-  <p>Wages, supplies, contractors, cloud costs, 20 states, ASC and Regular Credit, 3-year base period, multi-year totals. Enter your numbers and get your estimate instantly.</p>
+  <p>Wages, supplies, contractors, cloud costs, ASC and Regular Credit, 3-year base period and the startup payroll offset. Enter your numbers and get your federal estimate instantly.</p>
   <div class="badges">
     <div class="badge"><b>Federal</b> ASC + Regular Credit</div>
-    <div class="badge"><b>20</b> States Covered</div>
+    <div class="badge"><b>State</b> Credit Pointers</div>
     <div class="badge"><b>Startup</b> Payroll Offset</div>
     <div class="badge"><b>3-Year</b> Base Period</div>
-    <div class="badge"><b>4-Year</b> Multi-Year Total</div>
     <div class="badge"><b>80%</b> Substantially All Rule</div>
     <div class="badge"><b>12</b> Industries</div>
     <div class="badge"><b>No</b> Email Gate</div>
@@ -279,37 +278,28 @@ addEventListener('load',function(){setTimeout(go,5000)});})();
       <div class="f">
         <label for="state">State</label>
         <select id="state">
-          <option value="none">No state credit (or not listed)</option>
-          <option value="AZ">Arizona (24%)</option>
-          <option value="VA">Virginia (15 to 20%)</option>
-          <option value="CA">California (15%)</option>
-          <option value="MA">Massachusetts (10%)</option>
-          <option value="PA">Pennsylvania (10%)</option>
-          <option value="GA">Georgia (10%)</option>
-          <option value="NJ">New Jersey (10%)</option>
-          <option value="MN">Minnesota (10%)</option>
-          <option value="NY">New York (9%)</option>
-          <option value="OR">Oregon (5 to 15%)</option>
-          <option value="WI">Wisconsin (5 to 10%)</option>
-          <option value="MD">Maryland (10%)</option>
-          <option value="SC">South Carolina (5%)</option>
-          <option value="LA">Louisiana (8%)</option>
-          <option value="KS">Kansas (6.5%)</option>
-          <option value="OH">Ohio (7%)</option>
-          <option value="IL">Illinois (6.5%)</option>
-          <option value="CT">Connecticut (6%)</option>
-          <option value="TX">Texas (5%)</option>
-          <option value="CO">Colorado (3%)</option>
+          <option value="none">No state credit</option>
+          <option value="AZ">Arizona</option>
+          <option value="VA">Virginia</option>
+          <option value="CA">California</option>
+          <option value="MA">Massachusetts</option>
+          <option value="PA">Pennsylvania</option>
+          <option value="GA">Georgia</option>
+          <option value="NJ">New Jersey</option>
+          <option value="MN">Minnesota</option>
+          <option value="NY">New York</option>
+          <option value="OR">Oregon</option>
+          <option value="WI">Wisconsin</option>
+          <option value="MD">Maryland</option>
+          <option value="SC">South Carolina</option>
+          <option value="LA">Louisiana</option>
+          <option value="KS">Kansas</option>
+          <option value="OH">Ohio</option>
+          <option value="IL">Illinois</option>
+          <option value="CT">Connecticut</option>
+          <option value="TX">Texas</option>
+          <option value="CO">Colorado</option>
         </select>
-      </div>
-      <div class="f">
-        <label>Tax Year</label>
-        <div class="year-tabs">
-          <div class="ytab on" onclick="setYear('2026',this)">2026</div>
-          <div class="ytab" onclick="setYear('2025',this)">2025</div>
-          <div class="ytab" onclick="setYear('2024',this)">2024</div>
-          <div class="ytab" onclick="setYear('2023',this)">2023</div>
-        </div>
       </div>
     </div>
 
@@ -439,10 +429,10 @@ addEventListener('load',function(){setTimeout(go,5000)});})();
       <div class="brow"><span class="blbl">Credit Rate</span><span class="bval gold" id="bRate">-</span></div>
     </div>
     <div class="state-blk">
-      <div class="rlbl" style="margin-bottom:0.6rem;">State Credit</div>
+      <div class="rlbl" style="margin-bottom:0.6rem;">State Credit (not included in total)</div>
       <div class="state-inner none" id="stateInner">
         <div class="sname" id="stateName">No state selected</div>
-        <div class="snote" id="stateNote">Select your state above to include state credits.</div>
+        <div class="snote" id="stateNote">Select your state to see what to check. State credits are not added to the total.</div>
       </div>
     </div>
     <div class="pay-blk" id="payBlk">
@@ -454,18 +444,14 @@ addEventListener('load',function(){setTimeout(go,5000)});})();
     </div>
     <div class="multi-blk">
       <div class="multi-inner">
-        <div class="mlbl">4-Year Recoverable Credits</div>
-        <div class="mrow"><span>2026</span><span id="m2026">$0</span></div>
-        <div class="mrow"><span>2025 (amendable)</span><span id="m2025">$0</span></div>
-        <div class="mrow"><span>2024 (amendable)</span><span id="m2024">$0</span></div>
-        <div class="mrow"><span>2023 (amendable)</span><span id="m2023">$0</span></div>
-        <div class="mrow total-row"><span>Total Opportunity</span><span id="mTotal">$0</span></div>
+        <div class="mlbl">Prior Years</div>
+        <div class="snote" style="font-size:0.8rem;line-height:1.55;color:var(--text);">If you did qualifying R&amp;D in earlier years and never claimed it, you may be able to amend. Each year has its own QREs and base period, so run this calculator once per year with that year&#39;s actual numbers. Refund claims generally have to be filed within three years of filing the original return. <a href="/blog/amended-return-r-d-tax-credit" style="color:var(--gold);">How amended claims work</a></div>
       </div>
     </div>
     <div class="total-blk">
-      <div class="tvlbl">Combined Estimated Benefit</div>
+      <div class="tvlbl">Estimated Federal Credit</div>
       <div class="tvval" id="totalVal">$0</div>
-      <div class="tvnote" id="totalNote">Federal plus state credit. Preliminary estimate only.</div>
+      <div class="tvnote" id="totalNote">Federal credit only. Preliminary estimate.</div>
     </div>
     <div class="actions">
       <div class="btn-action" onclick="window.print()">Print or Save PDF</div>
@@ -509,7 +495,7 @@ addEventListener('load',function(){setTimeout(go,5000)});})();
 
   <h2>How the Calculator Works</h2>
   <p>Enter your qualified research expenses across four categories: wages, supplies, contract research and computing costs. The calculator applies the correct IRS treatment to each one, works out your base amount using your chosen method and prior year data, then applies the credit rate. The number updates as you type.</p>
-  <p>Most calculators online take wages only and show a rough range. This one handles the 65 percent contractor rule automatically, applies the 80 percent substantially-all wage rule when it applies, supports both ASC and Regular Credit methods with live switching, shows state credits for 20 states on top of the federal result and calculates your four-year recoverable total so you know what prior year amendments are worth before you pick up the phone.</p>
+  <p>Most calculators online take wages only and show a rough range. This one handles the 65 percent contractor rule automatically, applies the 80 percent substantially-all wage rule when it applies, supports both ASC and Regular Credit methods with live switching, flags the state credits you should ask about and lets you run each open year separately so you know what a prior year amendment might be worth before you pick up the phone.</p>
 
   <h2>ASC vs Regular Credit: Which to Use</h2>
   <div class="method-grid">
@@ -527,33 +513,16 @@ addEventListener('load',function(){setTimeout(go,5000)});})();
   <h2>The 80 Percent Substantially All Rule</h2>
   <p>When an employee spends 80 percent or more of their time on qualified research activities during the year, the IRS allows 100 percent of their wages to count as QREs. No pro-rating required. The substantially-all rule matters most for dedicated R&amp;D staff who spend almost all of their working hours on qualifying work. Toggle the selector in the calculator to see how much it changes your estimate.</p>
 
-  <h2>State R&amp;D Tax Credits: 20 States</h2>
-  <p>Twenty states offer R&amp;D credits that stack directly on top of the federal credit. Select your state in the calculator to add it to your estimate automatically.</p>
-  <table class="stbl">
-    <thead><tr><th>State</th><th>Rate</th><th>Key Detail</th></tr></thead>
-    <tbody>
-      <tr><td>Arizona</td><td>24%</td><td>Highest rate in the country. Refundable portion available for small businesses.</td></tr>
-      <tr><td>Virginia</td><td>15 to 20%</td><td>15% on first $300K of QREs, 20% above that for small businesses.</td></tr>
-      <tr><td>California</td><td>15%</td><td>No cap. Largest dollar-value state credit due to high engineering wages.</td></tr>
-      <tr><td>Massachusetts</td><td>10%</td><td>10% of QREs above a base amount. Strong biotech and software ecosystem.</td></tr>
-      <tr><td>Pennsylvania</td><td>10%</td><td>Applies to increase in QREs over prior year base.</td></tr>
-      <tr><td>Georgia</td><td>10%</td><td>Transferable for startups against payroll tax. Good for pre-revenue companies.</td></tr>
-      <tr><td>New Jersey</td><td>10%</td><td>10% of eligible R&amp;D expenses. Strong pharma and biotech industry presence.</td></tr>
-      <tr><td>Minnesota</td><td>10%</td><td>10% on first $2M of QREs, 2.5% above that.</td></tr>
-      <tr><td>Maryland</td><td>10%</td><td>Basic credit 10%, small business credit up to 15%. Strong defense contractor ecosystem.</td></tr>
-      <tr><td>New York</td><td>9%</td><td>Partially refundable for qualifying companies. Applies statewide.</td></tr>
-      <tr><td>Louisiana</td><td>8%</td><td>8% of QREs. Strong for manufacturing and chemical industry R&amp;D.</td></tr>
-      <tr><td>Ohio</td><td>7%</td><td>Nonrefundable, 7-year carryforward available.</td></tr>
-      <tr><td>Illinois</td><td>6.5%</td><td>6.5% of Illinois QREs above base amount.</td></tr>
-      <tr><td>Connecticut</td><td>6%</td><td>Partially refundable. Strong for biotech, fintech, and insurance tech.</td></tr>
-      <tr><td>Kansas</td><td>6.5%</td><td>6.5% credit on qualifying expenses. Available to businesses of all sizes.</td></tr>
-      <tr><td>Oregon</td><td>5 to 15%</td><td>Sliding scale based on QRE amount. Up to 15% for smaller claims.</td></tr>
-      <tr><td>Wisconsin</td><td>5 to 10%</td><td>5% base credit, 10% for research related to energy and manufacturing.</td></tr>
-      <tr><td>South Carolina</td><td>5%</td><td>5% of QREs. Simple calculation, low documentation burden.</td></tr>
-      <tr><td>Texas</td><td>5%</td><td>Applied against franchise tax. No income tax in Texas so this is the mechanism.</td></tr>
-      <tr><td>Colorado</td><td>3%</td><td>3% of QREs. Straightforward, low documentation requirements.</td></tr>
-    </tbody>
-  </table>
+  <h2>State R&amp;D Tax Credits</h2>
+  <p>Most states with an income or franchise tax offer some form of research credit, and several have changed their programs recently. Texas, for example, rewrote its credit effective January 1, 2026. We don&#39;t add a state dollar figure to your estimate because most state credits depend on things this calculator can&#39;t see:</p>
+  <ul>
+    <li><strong>A state base amount.</strong> Most state credits apply to the increase in in-state research spending above a base, not to your total spending.</li>
+    <li><strong>In-state research only.</strong> Work done outside the state usually doesn&#39;t count.</li>
+    <li><strong>Different definitions of qualifying expenses.</strong> They don&#39;t always match the federal rules.</li>
+    <li><strong>Caps, pre-approval and certification.</strong> Some states cap total credits, run applications or require a certificate before you claim.</li>
+    <li><strong>Refundability.</strong> Some credits can be paid in cash, others only reduce tax and carry forward.</li>
+  </ul>
+  <p>The selector lists states that have a research credit program so you know to ask. Check your state revenue department&#39;s current instructions or ask your CPA before counting on a number. See our <a href="/methodology">methodology page</a>.</p>
 
   <h2>Industry Guides</h2>
   <div class="il-grid">
@@ -603,15 +572,15 @@ addEventListener('load',function(){setTimeout(go,5000)});})();
 
   <div class="faq">
     <div class="faq-q" onclick="faqToggle(this)">How accurate is this calculator? <span class="faq-arr">&#8964;</span></div>
-    <div class="faq-a">This is a preliminary estimate using the actual IRS formulas for the ASC and Regular Credit methods. The number depends on how accurately you estimate your QREs and R&amp;D time percentages. A formal credit study will produce a more precise figure based on your actual payroll records, invoices and project documentation. Use this to understand the order of magnitude before deciding whether to pursue a full study.</div>
+    <div class="faq-a">This is a preliminary federal estimate using the IRS formulas for the ASC and Regular Credit methods. It does not know your tax liability, controlled group, gross receipts history or state rules, and it assumes the inputs you enter are qualified. See the <a href="/methodology">methodology page</a> for the assumptions. The number depends on how accurately you estimate your QREs and R&amp;D time percentages. A formal credit study will produce a more precise figure based on your actual payroll records, invoices and project documentation. Use this to understand the order of magnitude before deciding whether to pursue a full study.</div>
   </div>
   <div class="faq">
     <div class="faq-q" onclick="faqToggle(this)">Can I claim credits for prior years? <span class="faq-arr">&#8964;</span></div>
-    <div class="faq-a">Yes. You can amend returns to claim R&amp;D credits for the prior three years. Use the year tabs in the calculator to switch between years and see what each one may be worth. The multi-year panel in the results shows your four-year total. Many first-time claimants find their back-year credits are worth more than the current year because their R&amp;D spending was already happening, they just were not tracking it.</div>
+    <div class="faq-a">Yes. You can amend returns to claim R&amp;D credits for the prior three years. Refund claims generally have to be filed within three years of filing the original return, so check your filing dates. Run the calculator once per year using that year&#39;s actual expenses. Many first-time claimants find their back-year credits are worth more than the current year because their R&amp;D spending was already happening, they just were not tracking it.</div>
   </div>
   <div class="faq">
     <div class="faq-q" onclick="faqToggle(this)">What is the 65 percent contractor rule? <span class="faq-arr">&#8964;</span></div>
-    <div class="faq-a">When you pay outside contractors to perform qualified research, only 65 percent of what you pay counts as a QRE. The IRS reduces the qualifying amount because the contractor retains some intellectual property rights and does not bear the full financial risk of the research. Enter the full contract amount and the calculator applies the 65 percent rule automatically.</div>
+    <div class="faq-a">When you pay outside contractors to perform qualified research, only 65 percent of what you pay counts as a QRE. It is a statutory rule in IRC &sect;41(b)(3), and the work must be performed in the United States on your behalf. Enter the full contract amount and the calculator applies the 65 percent rule automatically.</div>
   </div>
   <div class="faq">
     <div class="faq-q" onclick="faqToggle(this)">My business is not profitable. Can I still benefit? <span class="faq-arr">&#8964;</span></div>
@@ -619,7 +588,7 @@ addEventListener('load',function(){setTimeout(go,5000)});})();
   </div>
   <div class="faq">
     <div class="faq-q" onclick="faqToggle(this)">What is the Section 280C election? <span class="faq-arr">&#8964;</span></div>
-    <div class="faq-a">When you claim the R&amp;D credit, the IRS requires you to reduce your wage deduction by the credit amount. The Section 280C(c)(2) election lets you take a reduced credit rate instead, so you keep the full wage deduction. At a 21 percent corporate tax rate, the reduced credit is roughly 11 percent under ASC instead of 14 percent. Toggle it in the calculator to compare both scenarios on your actual numbers.</div>
+    <div class="faq-a">When you claim the R&amp;D credit, you generally have to reduce your research deduction by the credit amount. The Section 280C(c)(2) election lets you take a reduced credit rate instead, so you keep the full deduction. At the 21 percent corporate rate, the reduced credit is roughly 11 percent under ASC instead of 14 percent. The election has to be made on a timely filed original return. Toggle it in the calculator to compare both scenarios on your actual numbers.</div>
   </div>
   <div class="faq">
     <div class="faq-q" onclick="faqToggle(this)">Do I need a specialist to claim the credit? <span class="faq-arr">&#8964;</span></div>
@@ -652,30 +621,11 @@ addEventListener('load',function(){setTimeout(go,5000)});})();
 </footer>
 
 <script>
-var METHOD='asc',PY_OPEN=false,STARTUP=false,S280C=false,CUR_YEAR='2026';
+var METHOD='asc',PY_OPEN=false,STARTUP=false,S280C=false;
 var STATES={
-  CA:{name:'California',rate:0.15,note:'No cap. Stacks on top of your federal credit.'},
-  NY:{name:'New York',rate:0.09,note:'Partially refundable for qualifying companies.'},
-  TX:{name:'Texas',rate:0.05,note:'Applied against franchise tax.'},
-  MA:{name:'Massachusetts',rate:0.10,note:'10 percent of QREs above a base amount.'},
-  IL:{name:'Illinois',rate:0.065,note:'6.5 percent of excess QREs above base.'},
-  PA:{name:'Pennsylvania',rate:0.10,note:'10 percent of increase over prior year base.'},
-  GA:{name:'Georgia',rate:0.10,note:'Transferable against payroll for startups.'},
-  OH:{name:'Ohio',rate:0.07,note:'Nonrefundable. 7-year carryforward.'},
-  NJ:{name:'New Jersey',rate:0.10,note:'10 percent of eligible R&D expenses.'},
-  MN:{name:'Minnesota',rate:0.10,note:'10 percent on first $2M, 2.5 percent above.'},
-  AZ:{name:'Arizona',rate:0.24,note:'Highest state rate in the country. Refundable portion available.'},
-  CO:{name:'Colorado',rate:0.03,note:'3 percent of QREs. Simple and low burden.'},
-  CT:{name:'Connecticut',rate:0.06,note:'Partially refundable.'},
-  VA:{name:'Virginia',rate:0.15,note:'15 percent on first $300K, 20 percent above for small biz.'},
-  OR:{name:'Oregon',rate:0.10,note:'Sliding scale 5 to 15 percent based on QRE amount.'},
-  WI:{name:'Wisconsin',rate:0.075,note:'5 to 10 percent depending on research category.'},
-  MD:{name:'Maryland',rate:0.10,note:'Basic 10 percent credit, up to 15 percent for small businesses.'},
-  SC:{name:'South Carolina',rate:0.05,note:'5 percent of QREs. Straightforward calculation.'},
-  LA:{name:'Louisiana',rate:0.08,note:'8 percent of QREs. Strong for manufacturing and chemical R&D.'},
-  KS:{name:'Kansas',rate:0.065,note:'6.5 percent on qualifying expenses. Available to all business sizes.'}
+  AZ:'Arizona',CA:'California',CO:'Colorado',CT:'Connecticut',GA:'Georgia',IL:'Illinois',KS:'Kansas',LA:'Louisiana',MD:'Maryland',MA:'Massachusetts',
+  MN:'Minnesota',NJ:'New Jersey',NY:'New York',OH:'Ohio',OR:'Oregon',PA:'Pennsylvania',SC:'South Carolina',TX:'Texas',VA:'Virginia',WI:'Wisconsin'
 };
-
 function fmt(n){if(!n||n===0)return '$0';return '$'+Math.round(n).toLocaleString('en-US');}
 function v(id){var x=parseFloat(document.getElementById(id).value);return isNaN(x)?0:x;}
 
@@ -704,13 +654,6 @@ function toggle280c(){
   document.getElementById('sw280c').className='sw'+(S280C?' on':'');
   calc();
 }
-function setYear(y,el){
-  CUR_YEAR=y;
-  var tabs=document.querySelectorAll('.ytab');
-  for(var i=0;i<tabs.length;i++) tabs[i].className='ytab';
-  el.className='ytab on';
-  calc();
-}
 function faqToggle(el){
   var a=el.nextElementSibling;
   var open=a.classList.contains('open');
@@ -718,27 +661,24 @@ function faqToggle(el){
   a.classList.toggle('open',!open);
 }
 
-function calcCredit(qre,py1,py2,py3,rcBase){
-  var base=0,credit=0,rate='';
-  if(METHOD==='asc'){
-    if(PY_OPEN&&(py1||py2||py3)){
-      var avg=(py1+py2+py3)/3;
-      base=avg*0.5;
-      var excess=Math.max(0,qre-base);
-      var r=S280C?(0.14*(1-0.21)):0.14;
-      credit=excess*r;
-      rate=(S280C?'~11%':'14%')+' ASC with base period';
+function calcCredit(qre,py1,py2,py3,rcBase,o){
+  o=o||{method:METHOD,pyOpen:PY_OPEN,s280c:S280C};
+  var base=0,credit=0,rate='',k=o.s280c?(1-0.21):1;
+  if(o.method==='asc'){
+    if(o.pyOpen&&(py1||py2||py3)){
+      base=((py1+py2+py3)/3)*0.5;
+      credit=Math.max(0,qre-base)*0.14*k;
+      rate=(o.s280c?'~11%':'14%')+' ASC with base period';
     } else {
-      var r=S280C?(0.06*(1-0.21)):0.06;
-      credit=qre*r;
-      rate=(S280C?'~4.7%':'6%')+' ASC no prior data';
+      credit=qre*0.06*k;
+      rate=(o.s280c?'~4.7%':'6%')+' ASC no prior data';
     }
   } else {
-    base=rcBase||0;
-    var excess=Math.max(0,qre-base);
-    var r=S280C?(0.20*(1-0.21)):0.20;
-    credit=excess*r;
-    rate=(S280C?'~15.8%':'20%')+' Regular Credit';
+    // The regular credit base can never be less than 50% of current-year QREs (IRC 41(c)(2)).
+    var floor=qre*0.5;
+    base=Math.max(rcBase||0,floor);
+    credit=Math.max(0,qre-base)*0.20*k;
+    rate=(o.s280c?'~15.8%':'20%')+' Regular Credit'+((rcBase||0)<floor?' (base set to 50% minimum)':'');
   }
   return {credit:credit,base:base,rate:rate};
 }
@@ -760,18 +700,15 @@ function calc(){
   var r=calcCredit(totalQRE,py1,py2,py3,rcBase);
   var fedCredit=r.credit;
 
-  var stateCredit=0;
   var sk=document.getElementById('state').value;
   if(sk!=='none'&&STATES[sk]){
-    var s=STATES[sk];
-    stateCredit=totalQRE*s.rate;
     document.getElementById('stateInner').className='state-inner';
-    document.getElementById('stateName').textContent=s.name+': '+fmt(stateCredit);
-    document.getElementById('stateNote').textContent=s.note;
+    document.getElementById('stateName').textContent=STATES[sk]+' has a research credit program';
+    document.getElementById('stateNote').textContent='Not included in your total. State credits usually apply to the increase in in-state research spending over a base amount, and rules on refundability, caps and certification change often. Check your state revenue department or ask a CPA.';
   } else {
     document.getElementById('stateInner').className='state-inner none';
     document.getElementById('stateName').textContent='No state selected';
-    document.getElementById('stateNote').textContent='Select your state above to include state credits.';
+    document.getElementById('stateNote').textContent='Select your state to see what to check. State credits are not added to the total.';
   }
 
   if(STARTUP){
@@ -779,9 +716,7 @@ function calc(){
     document.getElementById('payVal').textContent=fmt(po);
   }
 
-  var total=fedCredit+stateCredit;
-  var y26=total,y25=total*0.92,y24=total*0.85,y23=total*0.78;
-  var yTot=y26+y25+y24+y23;
+  var total=fedCredit;
 
   document.getElementById('fedCredit').textContent=fmt(fedCredit);
   document.getElementById('fedMethod').textContent=totalQRE>0?('Using '+r.rate):'Enter your expenses above';
@@ -793,14 +728,9 @@ function calc(){
   document.getElementById('bBase').textContent=fmt(r.base);
   document.getElementById('bRate').textContent=r.rate||'-';
   document.getElementById('totalVal').textContent=fmt(total);
-  document.getElementById('m2026').textContent=fmt(y26);
-  document.getElementById('m2025').textContent=fmt(y25);
-  document.getElementById('m2024').textContent=fmt(y24);
-  document.getElementById('m2023').textContent=fmt(y23);
-  document.getElementById('mTotal').textContent=fmt(yTot);
 
   var entity=document.getElementById('entity').value;
-  var note='Federal plus state combined. ';
+  var note='Federal credit only. ';
   if(entity==='scorp') note+='S-Corp or Partnership: credit passes through to owners. ';
   if(entity==='startup') note+='Enable the startup payroll offset toggle if under 5 years old and under $5M revenue. ';
   note+='Preliminary estimate only.';
@@ -821,7 +751,7 @@ function updateEg(){
     var e=egs[i];
     var w=e.p*e.s*e.r;
     var qre=w+e.sup+(e.con*0.65)+e.cmp;
-    var cr=calcCredit(qre,0,0,0,0);
+    var cr=calcCredit(qre,0,0,0,0,{method:'asc',pyOpen:false,s280c:false});
     document.getElementById(e.id).textContent=fmt(cr.credit);
   }
 }
@@ -839,10 +769,9 @@ function loadEx(p,s,r,sup,con,cmp){
 
 function copyResults(){
   var fed=document.getElementById('fedCredit').textContent;
-  var state=document.getElementById('stateName').textContent;
   var total=document.getElementById('totalVal').textContent;
   var method=document.getElementById('fedMethod').textContent;
-  var text='Owedco R&D Tax Credit Estimate\n\nFederal Credit: '+fed+'\nState: '+state+'\nCombined Total: '+total+'\nMethod: '+method+'\n\nowedco.com/rd-tax-credit-calculator';
+  var text='Owedco R&D Tax Credit Estimate\n\nEstimated Federal Credit: '+fed+'\nMethod: '+method+'\n\nowedco.com/rd-tax-credit-calculator';
   if(navigator.clipboard){
     navigator.clipboard.writeText(text).then(function(){
       var btn=document.getElementById('copyBtn');
