@@ -1,3 +1,1 @@
-# ads.txt for owedco.com
-# Uncomment and replace with your real Publisher ID when AdSense approves you:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-8219291075078619, DIRECT, f08c47fec0942fa0
