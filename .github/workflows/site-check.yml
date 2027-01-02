@@ -1,0 +1,18 @@
+name: Site freshness check
+on:
+  schedule: [{cron: '0 3 * * 1'}]
+  workflow_dispatch:
+permissions: {contents: write, issues: write}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/site_check.py
+      - run: if grep -q '^- \[ \]' site-report.md; then gh issue create --title "Site check $(date +%F)" --body-file site-report.md; fi
+        env: {GH_TOKEN: '${{ github.token }}'}
+      - run: |
+          git config user.name site-check
+          git config user.email actions@github.com
+          git add tools/source_hashes.json
+          git diff --cached --quiet || (git commit -m "Update source snapshots" && git push)
