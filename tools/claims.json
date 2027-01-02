@@ -46,5 +46,24 @@
    "150",
    "75%"
   ]
+ },
+ {
+  "claim": "Texas: 8.722%, 10.903%, 20-report carryforward",
+  "page": "state-rd-tax-credits.html",
+  "source": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB02206F.htm",
+  "checked": "2027-01-02",
+  "must_contain": [
+   "8.722",
+   "10.903"
+  ]
+ },
+ {
+  "claim": "Illinois: credit available through tax years ending December 31, 2031",
+  "page": "state-rd-tax-credits.html",
+  "source": "https://tax.illinois.gov/forms/incometax/currentyear/iit-bit-shared-forms/schedule_1299-i.html",
+  "checked": "2027-01-02",
+  "must_contain": [
+   "December 31, 2031"
+  ]
  }
 ]
