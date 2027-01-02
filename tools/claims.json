@@ -26,5 +26,25 @@
   "must_contain": [
    "1.3 percent"
   ]
+ },
+ {
+  "claim": "Georgia: 5-year carryforward for credits from 2025, 50% limit",
+  "page": "state-rd-tax-credits.html",
+  "source": "https://law.justia.com/codes/georgia/2023/title-48/chapter-7/article-2/section-48-7-40-12-d-1/",
+  "checked": "2027-01-02",
+  "must_contain": [
+   "five years",
+   "50 percent"
+  ]
+ },
+ {
+  "claim": "Arizona: 24%, under 150 employees, 75% refund",
+  "page": "state-rd-tax-credits.html",
+  "source": "https://www.azcommerce.com/media/ipolf0kc/aca-ruling-24-04-rd-website.pdf",
+  "checked": "2027-01-02",
+  "must_contain": [
+   "150",
+   "75%"
+  ]
  }
 ]
