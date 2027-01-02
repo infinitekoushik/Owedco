@@ -27,6 +27,16 @@ for u in sources:
         new[u]=old.get(u,'')
         issues.append(f'Could not open source: {u} ({e})')
 state.write_text(json.dumps(new,indent=1))
+for c in json.loads(pathlib.Path('tools/claims.json').read_text()):
+    age=(datetime.date.today()-datetime.date.fromisoformat(c['checked'])).days
+    if age>180: issues.append(f"Recheck ({age} days old): {c['claim']} -> {c['source']}")
+    try:
+        req=urllib.request.Request(c['source'],headers={'User-Agent':'Mozilla/5.0 OwedCoCheck'})
+        body=' '.join(urllib.request.urlopen(req,timeout=30).read().decode('utf-8','ignore').split())
+        for w in c['must_contain']:
+            if w.lower() not in body.lower(): issues.append(f"Text '{w}' not found: {c['claim']} -> {c['source']}")
+    except Exception as e:
+        issues.append(f"Could not verify: {c['claim']} ({e})")
 report='\n'.join(f'- [ ] {i}' for i in sorted(set(issues))) or 'No issues found.'
 pathlib.Path('site-report.md').write_text(report)
 print(report)
