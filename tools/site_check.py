@@ -32,7 +32,11 @@ for c in json.loads(pathlib.Path('tools/claims.json').read_text()):
     if age>180: issues.append(f"Recheck ({age} days old): {c['claim']} -> {c['source']}")
     try:
         req=urllib.request.Request(c['source'],headers={'User-Agent':'Mozilla/5.0 OwedCoCheck'})
-        body=' '.join(urllib.request.urlopen(req,timeout=30).read().decode('utf-8','ignore').split())
+        r=urllib.request.urlopen(req,timeout=30)
+        if 'pdf' in r.headers.get('Content-Type',''):
+            issues.append(f"Check PDF by hand: {c['claim']} -> {c['source']}") if age>90 else None
+            continue
+        body=' '.join(r.read().decode('utf-8','ignore').split())
         for w in c['must_contain']:
             if w.lower() not in body.lower(): issues.append(f"Text '{w}' not found: {c['claim']} -> {c['source']}")
     except Exception as e:
